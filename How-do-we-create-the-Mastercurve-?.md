@@ -6,7 +6,7 @@ Where $`\omega`$ is measured in rad/s.
 The objective is therefore to fit a, b, c and d using a non-linear minimization scheme. The objective function is stated as follows
 
 ```math
-\textrm{minimize}\hspace{1mm}\left\{|\textrm{Y}_{\textrm{pred}} - \textrm{Y}|\right\} \hspace{1mm} \rightarrow \hspace{1mm} [\textrm{a},\textrm{b},\textrm{c},\textrm{d}]
+\textrm{minimize}\hspace{1mm}O = \left\{|\textrm{Y}_{\textrm{pred}} - \textrm{Y}|\right\} \hspace{1mm} \rightarrow \hspace{1mm} [\textrm{a},\textrm{b},\textrm{c},\textrm{d}]
 ```
 
 In a scenario where you have n-amount of temperature line segments one would have to fit n-amount of curves equivalent to a total of 4n constants. Below figure illustrates the fitting.
