@@ -1,5 +1,4 @@
-The holistic tanh approach assumes that each temperature line segment related to the storage modulus over a range of frequencies have the following shape
-
+Each temperature line segment related to the storage modulus over a range of frequencies is assumed to have the following shape
 ```math
 E'(\omega) = \textrm{a}\hspace{1mm}\textrm{tanh}\left(\textrm{b}\hspace{1mm}\left(\textrm{log}\left(\omega\right)\hspace{1mm}+\hspace{1mm}\textrm{c}\right)\right)\hspace{1mm}+\hspace{1mm}\textrm{d}
 ```
