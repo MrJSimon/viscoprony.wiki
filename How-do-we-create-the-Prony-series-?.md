@@ -1,6 +1,6 @@
 ## **Maxwell generalized equations**
 
-When using the mastercurve in numerical modelling, it is customary to fit a prony-series to the shifted data. The storage- and loss modulus can be described using the following relations
+When using the mastercurve in numerical modelling, it is customary to fit a Prony series to the shifted data. The storage- and loss modulus can be described using the following relations
 
 ```math
 E^{\prime}(\omega) = E_0\left[1 - \sum_{i=1}^{N} e_i^P \right] + E_0 \sum_{i=1}^{N} \frac{e_i^P \tau_i^2 \omega^2}{1 + \tau_i^2 \omega^2}
@@ -11,7 +11,7 @@ E^{\prime\prime}(\omega) = E_0 \sum_{i=1}^{N} \frac{e_i^P \tau_i \omega}{1 + \ta
 ```
 <br>
 
-Where $\omega$ is measured in [rad/s] and $N$ is the number of terms in the Prony series. 
+Where $\omega$ is measured in [rad/s] and $N$ is the number of terms in the Prony series. <br> Please note when including the substitution, ensures that $\sum_{i=1}^{N} e_i^p <= 1$.
 
 ## **Number of Prony series terms**
 This program utilizes the number of logarithmic decades by computing the ratio between the largest to smallest angular frequency in the $\log_{10}$ domain,
@@ -21,7 +21,7 @@ to determine the required $N$-number of series
 N = \textrm{int}\left(\frac{\log_{10}(\omega_{\max})}{\log_{10}(\omega_{\min})}\right)
 ```
 
-Please note that a single prony-series have two associated terms. 
+Please note that a single Prony series have two associated terms. 
 
 ```math
 e_i^P, \hspace{2mm} \tau_i
