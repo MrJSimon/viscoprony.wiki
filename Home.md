@@ -5,6 +5,6 @@ This wiki provides detailed documentation on the methods and theory behind **vis
 Here you will find:
 
 - 📈 **[How do we create the Mastercurve?](https://github.com/MrJSimon/viscoprony/wiki/How-do-we-create-the-Mastercurve-%3F)** – Explains the time-temperature superposition and shift factor fitting.
-- 📊 **[How do we create the Prony series?](./How-do-we-create-the-Prony-series-?)** – Covers fitting Prony-series parameters for FEA implementations.
+- 📊 **[How do we create the Prony series?](https://github.com/MrJSimon/viscoprony/wiki/How-do-we-create-the-Prony-series-%3F)** – Covers fitting Prony-series parameters for FEA implementations.
 
 Use these pages to dive deeper into the methodology, equations, and examples.
