@@ -2,6 +2,8 @@ Each temperature line segment related to the storage modulus over a range of fre
 ```math
 E'(\omega) = \textrm{a}\hspace{1mm}\textrm{tanh}\left(\textrm{b}\hspace{1mm}\left(\textrm{log}\left(\omega\right)\hspace{1mm}+\hspace{1mm}\textrm{c}\right)\right)\hspace{1mm}+\hspace{1mm}\textrm{d}
 ```
+E'(\omega) = a \, \tanh\left(b \, \left(\log(\omega) + c\right)\right) + d
+
 Where $`\omega`$ is measured in rad/s.
 The objective is therefore to fit a, b, c and d using a non-linear minimization scheme. The objective function is stated as follows
 
