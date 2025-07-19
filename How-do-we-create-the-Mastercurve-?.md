@@ -26,13 +26,9 @@ To shift the data to any given reference temperature, we locate the index associ
 \textrm{S}_{\textrm{Tref}} = \textrm{S}/\textrm{S}[\textrm{n}_\textrm{Tref}]
 ```
 
-The final - product / shifted relative to [-40,20,80] degree celcius can be seen in the below images
+The final - product / shifted relative to the temperature of interest can be seen in the below images
 
-<div align="center">
-![tanh_shifted_master_neg40](uploads/17bf5a57818ad48ea0a2e0f78fb66be0/tanh_shifted_master_neg40.png){width=33%}
-![tanh_shifted_master_20](uploads/dedae764355448d88f84f734a0fccef0/tanh_shifted_master_20.png){width=33%}
-![tanh_shifted_master_80](uploads/b5693c939a2608ab7515a5d05f50ac8f/tanh_shifted_master_80.png){width=33%}
-</div>
+<p align="center"> <img src="https://github.com/MrJSimon/viscoprony/blob/main/docs/images/shiftedtanhconceptcurve.png?raw=true" alt="Extrapolation Interpolation concept" width="60%"> </p> 
 
 references:
 <br>
