@@ -12,6 +12,7 @@ O = |\textrm{Y}_{\textrm{pred}} - \textrm{Y}|
 In a scenario where you have n-amount of temperature line segments one would have to fit n-amount of curves equivalent to a total of 4N constants. 
 Below figure illustrates the fitting procedure
 
+<p align="center"> <img src="https://github.com/MrJSimon/viscoprony/blob/main/docs/images/ShiftfactorVsTemperatures.png?raw=true" alt="Shift Factors" width="70%"> </p> ```
 
 
 <div align="center">
