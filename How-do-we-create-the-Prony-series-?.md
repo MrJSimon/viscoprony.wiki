@@ -71,7 +71,7 @@ The objective function is weighted equally between the storage- and loss modulus
 
 
 ### 📖 References
-[1] *scipy.optimize.differential_evolution – SciPy documentation*,  
+[1] *The Scipy community*,  
 [https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.differential_evolution.html](https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.differential_evolution.html)
 
 [2] *Differential Evolution – A Simple and Efficient Heuristic for Global Optimization over Continuous Spaces*,  
