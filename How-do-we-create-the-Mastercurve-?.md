@@ -36,3 +36,9 @@ The final - product / shifted relative to [-40,20,80] degree celcius can be seen
 ![tanh_shifted_master_20](uploads/dedae764355448d88f84f734a0fccef0/tanh_shifted_master_20.png){width=33%}
 ![tanh_shifted_master_80](uploads/b5693c939a2608ab7515a5d05f50ac8f/tanh_shifted_master_80.png){width=33%}
 </div>
+
+references:
+<br>
+"Prediction of modulus at various strain rates from dynamic mechanical analysis data for polymer matrix composites"
+<br>
+by Steven Eric Zeltmann, Keerthana A. Prakash, Mrityunjay Doddamani, Nikhil Gupta
