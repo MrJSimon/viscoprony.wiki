@@ -3,7 +3,7 @@ Each temperature line segment related to the storage modulus over a range of fre
 $$E^{\prime}_{\text{pred}}(\omega) = a \ \tanh\left(b \ \left(\log(\omega) + c\right)\right) + d$$
 
 Where $`\omega`$ is measured in rad/s.
-The objective is therefore to fit a, b, c and d using a non-linear minimization scheme. The objective function is stated as follows
+The objective is therefore to fit **a**, **b**, **c**, and **d** using a non-linear minimization scheme. The objective function is stated as follows
 
 
 $$ O = \left|E^{\prime}_{\text{pred}} - E^{\prime} \right| $$
@@ -14,14 +14,14 @@ Below figure illustrates the fitting procedure
 
 <p align="center"> <img src="https://github.com/MrJSimon/viscoprony/blob/main/docs/images/tanh_modelfit.png?raw=true" alt="model fit illustration" width="50%"> </p> 
 
-The next step is to generate the **Mastercurve**. Everything is shifted to the left relative to the first tanh curve with the lowest temperature (the top red line in the figure above). In some scenarios, the curves may not overlap from one temperature to the next, while in others they may.
-These two cicrumstances may present themselves in the same data-set. This predicament is accounted for in the code and illustrated in the below figure.
+The next step is to generate the **Mastercurve**. Everything is shifted to the left relative to the first tanh curve with the lowest temperature (the top red line in the figure above). In some scenarios, the curves may **not overlap** from one temperature to the next, while in others they may.
+These two cicrumstances may present themselves in the same data-set. This predicament is accounted for in the code and illustrated below.
 
 <p align="center"> <img src="https://github.com/MrJSimon/viscoprony/blob/main/docs/images/ExtrapolationInterpolationConcept.png?raw=true" alt="Extrapolation Interpolation concept" width="80%"> </p> 
- 
-The end result is a vector containing the n-amout of shiftfactors - denoted shift.
-To shift the data to any given reference temperature, we locate the index associated with the n'th temperature of interest.
 
+The end result is a vector containing the *n* shift factors.  
+To shift the data to any given reference temperature, we locate the index associated with the *n<sub>Tref</sub>* temperature of interest.
+ 
 ```math
 \textrm{S}_{\textrm{Tref}} = \textrm{S}/\textrm{S}[\textrm{n}_\textrm{Tref}]
 ```
@@ -30,8 +30,6 @@ The final - product / shifted relative to the temperature of interest can be see
 
 <p align="center"> <img src="https://github.com/MrJSimon/viscoprony/blob/main/docs/images/shiftedtanhconceptcurve.png?raw=true" alt="Extrapolation Interpolation concept" width="50%"> </p> 
 
-references:
-<br>
-[1] "Prediction of modulus at various strain rates from dynamic mechanical analysis data for polymer matrix composites"
-<br>
-by Steven Eric Zeltmann, Keerthana A. Prakash, Mrityunjay Doddamani, Nikhil Gupta
+### 📖 References
+[1] *Prediction of modulus at various strain rates from dynamic mechanical analysis data for polymer matrix composites*,  
+by Steven Eric Zeltmann, Keerthana A. Prakash, Mrityunjay Doddamani, Nikhil Gupta.
