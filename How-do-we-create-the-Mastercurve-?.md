@@ -12,6 +12,8 @@ O = |\textrm{Y}_{\textrm{pred}} - \textrm{Y}|
 In a scenario where you have n-amount of temperature line segments one would have to fit n-amount of curves equivalent to a total of 4N constants. 
 Below figure illustrates the fitting procedure
 
+
+
 <div align="center">
 ![Figure_1_tanh_model_fit](uploads/35e0dac169994133b3cff0cd31bc450c/Figure_1_tanh_model_fit.png)
 </div>
