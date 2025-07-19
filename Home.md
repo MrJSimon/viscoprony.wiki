@@ -1,1 +1,10 @@
-Welcome to the viscoprony wiki!
+# Welcome to the viscoprony Wiki! 👋
+
+This wiki provides detailed documentation on the methods and theory behind **viscoprony**, a Python package for viscoelastic material modeling.
+
+Here you will find:
+
+- 📈 **[How do we create the Mastercurve?](./How-do-we-create-the-Mastercurve-?)** – Explains the time-temperature superposition and shift factor fitting.
+- 📊 **[How do we create the Prony series?](./How-do-we-create-the-Prony-series-?)** – Covers fitting Prony-series parameters for FEA implementations.
+
+Use these pages to dive deeper into the methodology, equations, and examples.
