@@ -14,8 +14,8 @@ Below figure illustrates the fitting procedure
 
 <p align="center"> <img src="https://github.com/MrJSimon/viscoprony/blob/main/docs/images/tanh_modelfit.png?raw=true" alt="model fit illustration" width="50%"> </p> 
 
-The next step is to generate the **Mastercurve**. Everything is shifted to the left relative to the first tanh curve with the lowest temperature (The first/top red line in the above figure). In some scenarious the curves may not overlap from one temperature to the next, and in some they may.
-These two cicrumstances may present themselves in the same data-set, this predicament is accounted for in the code and illustrate in the below figure.
+The next step is to generate the **Mastercurve**. Everything is shifted to the left relative to the first tanh curve with the lowest temperature (the top red line in the figure above). In some scenarios, the curves may not overlap from one temperature to the next, while in others they may.
+These two cicrumstances may present themselves in the same data-set. This predicament is accounted for in the code and illustrated in the below figure.
 
 <p align="center"> <img src="https://github.com/MrJSimon/viscoprony/blob/main/docs/images/ExtrapolationInterpolationConcept.png?raw=true" alt="Extrapolation Interpolation concept" width="80%"> </p> 
  
