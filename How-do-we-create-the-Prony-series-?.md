@@ -3,11 +3,11 @@
 When using the mastercurve in numerical modelling, it is customary to fit a Prony series to the shifted data. The storage- and loss modulus can be described using the following relations
 
 ```math
-E_p^{\prime}(\omega) = E_0\left[1 - \sum_{i=1}^{N} e_i^P \right] + E_0 \sum_{i=1}^{N} \frac{e_i^P \tau_i^2 \omega^2}{1 + \tau_i^2 \omega^2}
+E_\mathrm{p}^{\prime}(\omega) = E_0\left[1 - \sum_{i=1}^{N} e_i^P \right] + E_0 \sum_{i=1}^{N} \frac{e_i^P \tau_i^2 \omega^2}{1 + \tau_i^2 \omega^2}
 ```
 
 ```math
-E_p^{\prime\prime}(\omega) = E_0 \sum_{i=1}^{N} \frac{e_i^P \tau_i \omega}{1 + \tau_i^2 \omega^2}, \quad e_i^p = \hat{e}_i\lambda/\sum_{i=1}^{N}\hat{e}_i
+E_\mathrm{p}^{\prime\prime}(\omega) = E_0 \sum_{i=1}^{N} \frac{e_i^P \tau_i \omega}{1 + \tau_i^2 \omega^2}, \quad e_i^p = \hat{e}_i\lambda/\sum_{i=1}^{N}\hat{e}_i
 ```
 <br>
 
