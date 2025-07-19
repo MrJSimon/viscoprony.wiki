@@ -1,4 +1,4 @@
-Each temperature line segment related to the storage modulus over a range of frequencies is assumed to have the following shape
+Each temperature line segment related to the storage modulus over a range of frequencies is assumed to have the following shape as done in [1]
 ```math
 E'(\omega) = \textrm{a}\hspace{1mm}\textrm{tanh}\left(\textrm{b}\hspace{1mm}\left(\textrm{log}\left(\omega\right)\hspace{1mm}+\hspace{1mm}\textrm{c}\right)\right)\hspace{1mm}+\hspace{1mm}\textrm{d}
 ```
@@ -6,10 +6,11 @@ Where $`\omega`$ is measured in rad/s.
 The objective is therefore to fit a, b, c and d using a non-linear minimization scheme. The objective function is stated as follows
 
 ```math
-\textrm{minimize}\hspace{1mm}O = \left\{|\textrm{Y}_{\textrm{pred}} - \textrm{Y}|\right\} \hspace{1mm} \rightarrow \hspace{1mm} [\textrm{a},\textrm{b},\textrm{c},\textrm{d}]
+O = |\textrm{Y}_{\textrm{pred}} - \textrm{Y}|
 ```
 
-In a scenario where you have n-amount of temperature line segments one would have to fit n-amount of curves equivalent to a total of 4n constants. Below figure illustrates the fitting.
+In a scenario where you have n-amount of temperature line segments one would have to fit n-amount of curves equivalent to a total of 4N constants. 
+Below figure illustrates the fitting procedure
 
 <div align="center">
 ![Figure_1_tanh_model_fit](uploads/35e0dac169994133b3cff0cd31bc450c/Figure_1_tanh_model_fit.png)
@@ -39,6 +40,6 @@ The final - product / shifted relative to [-40,20,80] degree celcius can be seen
 
 references:
 <br>
-"Prediction of modulus at various strain rates from dynamic mechanical analysis data for polymer matrix composites"
+[1] "Prediction of modulus at various strain rates from dynamic mechanical analysis data for polymer matrix composites"
 <br>
 by Steven Eric Zeltmann, Keerthana A. Prakash, Mrityunjay Doddamani, Nikhil Gupta
