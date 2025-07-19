@@ -15,18 +15,16 @@ Below figure illustrates the fitting procedure
 <p align="center"> <img src="https://github.com/MrJSimon/viscoprony/blob/main/docs/images/tanh_modelfit.png?raw=true" alt="model fit illustration" width="50%"> </p> 
 
 The next step is to generate the **Mastercurve**. Everything is shifted to the left relative to the first tanh curve with the lowest temperature (the top red line in the figure above). In some scenarios, the curves may **not overlap** from one temperature to the next, while in others they may.
-These two cicrumstances may present themselves in the same data-set. This predicament is accounted for in the code and illustrated below.
+These two circumstances may present themselves in the same data-set. This predicament is accounted for in the code and illustrated below.
 
 <p align="center"> <img src="https://github.com/MrJSimon/viscoprony/blob/main/docs/images/ExtrapolationInterpolationConcept.png?raw=true" alt="Extrapolation Interpolation concept" width="80%"> </p> 
 
 The end result is a vector containing the *n* shift factors.  
 To shift the data to any given reference temperature, we locate the index associated with the *n<sub>Tref</sub>* temperature of interest.
  
-```math
-\textrm{S}_{\textrm{Tref}} = \textrm{S}/\textrm{S}[\textrm{n}_\textrm{Tref}]
-```
+$$ S_{\text{Tref}} = S / S[n_{\text{Tref}}] $$
 
-The final - product / shifted relative to the temperature of interest can be seen in the below images
+The final product shifted relative to the temperature of interest can be seen in the following figure.
 
 <p align="center"> <img src="https://github.com/MrJSimon/viscoprony/blob/main/docs/images/shiftedtanhconceptcurve.png?raw=true" alt="Extrapolation Interpolation concept" width="50%"> </p> 
 
