@@ -1,12 +1,12 @@
 Each temperature line segment related to the storage modulus over a range of frequencies is assumed to have the following shape as done in [1]
 
-$$E^{\prime}_{\text{pred}}(\omega) = a \ \tanh\left(b \ \left(\log(\omega) + c\right)\right) + d$$
+$$E^{\prime}_{\text{p}}(\omega) = a \ \tanh\left(b \ \left(\log(\omega) + c\right)\right) + d$$
 
 Where $`\omega`$ is measured in rad/s.
 The objective is therefore to fit **a**, **b**, **c**, and **d** using a non-linear minimization scheme. The objective function is stated as follows
 
 
-$$ O = \left|E^{\prime}_{\text{pred}} - E^{\prime} \right| $$
+$$ O = \left|E^{\prime}_{\text{p}} - E^{\prime} \right| $$
 
 
 In a scenario where you have n-amount of temperature line segments one would have to fit n-amount of curves equivalent to a total of 4N constants. 
